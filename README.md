@@ -1,0 +1,2 @@
+# Student-Marks-Management-System-using-Collections-Generics-Lambda-Expressions-Streams-API
+This repository contains two Java console-based management systems developed to demonstrate the practical use of Collections Framework, Generics, Lambda Expressions, Streams API in Java.  The projects focus on writing clean, modular, modern Java code while performing real-world operations such as sorting, filtering, aggregation, and data analysis.
